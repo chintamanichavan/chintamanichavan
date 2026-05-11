@@ -15,8 +15,6 @@ Here are some ideas to get you started:
 
 ### Hi there 👋
 
-![Chintamani's GitHub stats](https://github-readme-stats.vercel.app/api?username=chintamanichavan&count_private=true&show_icons=true&theme=dark#gh-dark-mode-only)
-
 ![](https://komarev.com/ghpvc/?username=KhachDavid)
 
 
